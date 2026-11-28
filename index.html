@@ -496,14 +496,14 @@
 
             <div id="counter" class="counter"></div>
 
-            <div class="subtext">Дата дембеля (предположительная): 28.10.2027</div>
+            <div class="subtext">Дата дембеля (предположительная): 22.10.2027</div>
         </div>
 
         <!-- Вкладка: дни (365 → 1) -->
         <div class="view" id="view-days">
             <div class="days-progress">
                 <span>Пройдено дней</span>
-                <span><b id="days-done">0</b> из 365 · осталось <b id="days-left">365</b></span>
+                <span><b id="days-done">0</b> из 360 · осталось <b id="days-left">360</b></span>
             </div>
             <div class="bar"><div id="days-bar-fill"></div></div>
 
@@ -550,9 +550,9 @@
     }
 
     // ================== СЧЕТЧИК ==================
-    const targetDate = new Date(2027, 9, 28, 0, 0, 0);
+    const targetDate = new Date(2027, 9, 22, 0, 0, 0);
     const checkDate = new Date(2026, 9, 28, 0, 0, 0);
-    const TOTAL_DAYS = 365;
+    const TOTAL_DAYS = 360;
 
     function getPlural(number, one, two, five) {
         let n = Math.abs(number);
